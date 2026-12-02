@@ -76,6 +76,11 @@ I'm an entry-level Full Stack Developer and B.Tech Information Technology gradua
 - Developed a responsive seasonal nutrition recommendation application.
 - Included nutritional information, ingredient suggestions and meal recommendations.
 - Technologies: React, HTML, CSS, JavaScript.
+### 4. 🚗 ParkEase – Smart Parking Reservation Platform
+
+- Developed a web-based smart parking application that allows users to check parking slot availability and reserve spaces in advance.
+- Implemented vehicle details, parking reservations, booking cancellation and parking history features.
+- Integrated REST APIs with MySQL for efficient data management.
 
 ---
 
